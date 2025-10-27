@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460793363038",
+    "project_id": "vakiott-14116",
+    "storage_bucket": "vakiott-14116.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460793363038:android:473a7171048567f77652cf",
+        "android_client_info": {
+          "package_name": "com.vakiapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi8uiOR6E9OIa24_arEBUqW1YFTbvOCoM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
